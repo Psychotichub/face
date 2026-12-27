@@ -1,0 +1,6 @@
+{
+  "name": "Persona Gate",
+  "description": "Optical face recognition and emotion-triggered studio experience powered by authorized portraits stored directly in your project files.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

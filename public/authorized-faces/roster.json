@@ -1,0 +1,73 @@
+{
+  "defaultThreshold": 0.56,
+  "people": [
+    {
+      "file": "member_one.jpg",
+      "name": "Member One",
+      "role": "Authorized Person",
+      "clearance": "Full Access",
+      "greeting": "Welcome back. Your face matched the enrolled project portrait.",
+      "emotionMessages": {
+        "happy": {
+          "title": "Golden Smile Unlocked",
+          "message": "Your smile unlocked the special golden effect and full member welcome experience.",
+          "perk": "Special Access Unlocked"
+        },
+        "surprised": {
+          "title": "Discovery Pulse Active",
+          "message": "Surprise detected — opening fresh previews and the shockwave effect.",
+          "perk": "Preview Mode Open"
+        },
+        "neutral": {
+          "title": "Verified & Ready",
+          "message": "Welcome in. Smile or change your expression to trigger a unique effect and message.",
+          "perk": "Member Access Active"
+        },
+        "sad": {
+          "title": "Take It Easy",
+          "message": "Slowing the mood down with a soft indigo rainfall effect. Hoping your day gets brighter.",
+          "perk": "Calm Mode Active"
+        },
+        "angry": {
+          "title": "High Intensity",
+          "message": "Strong energy spotted — activating the crimson ember frame and reset prompt.",
+          "perk": "Reset Prompt Active"
+        }
+      }
+    },
+    {
+      "file": "member_two.jpeg",
+      "name": "Member Two",
+      "role": "Authorized Person",
+      "clearance": "Full Access",
+      "greeting": "Welcome in. Your face matched the enrolled project portrait.",
+      "emotionMessages": {
+        "happy": {
+          "title": "Golden Smile Unlocked",
+          "message": "Your smile unlocked the special golden sunburst effect and personal welcome message.",
+          "perk": "Special Access Unlocked"
+        },
+        "surprised": {
+          "title": "Discovery Pulse Active",
+          "message": "Wide-eyed surprise detected — launching the prism shockwave effect for your session.",
+          "perk": "Preview Mode Open"
+        },
+        "neutral": {
+          "title": "Verified & Ready",
+          "message": "Identity confirmed. Smile or try another expression to reveal each hidden effect.",
+          "perk": "Member Access Active"
+        },
+        "sad": {
+          "title": "Gentle Pause",
+          "message": "Switching to quiet indigo rainfall. Take a moment—everything here is waiting for you.",
+          "perk": "Calm Mode Active"
+        },
+        "angry": {
+          "title": "Focused Intensity",
+          "message": "Crimson embers active. Take a quick breath and reset whenever you're ready.",
+          "perk": "Reset Prompt Active"
+        }
+      }
+    }
+  ]
+}
